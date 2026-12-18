@@ -1,0 +1,7 @@
+{
+  "/api": {
+    "target": "https://test.elforo.com.py",
+    "secure": true,
+    "changeOrigin": true
+  }
+}
